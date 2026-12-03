@@ -1,0 +1,76 @@
+.header {
+  background: var(--ink);
+  color: #fff;
+}
+
+.headerInner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 22px 24px;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.logo {
+  display: grid;
+  place-items: center;
+  width: 46px;
+  height: 46px;
+  border-radius: 14px;
+  background: var(--brand);
+  font-size: 24px;
+  font-weight: 800;
+  box-shadow: 0 0 0 4px rgb(240 78 55 / 0.25);
+}
+
+.title {
+  font-size: 26px;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+
+.tagline {
+  color: #b9bfd3;
+}
+
+.github {
+  padding: 8px 14px;
+  border: 1px solid rgb(255 255 255 / 0.2);
+  border-radius: 10px;
+  color: #fff;
+  font-size: 14px;
+  text-decoration: none;
+}
+
+.github:hover {
+  background: rgb(255 255 255 / 0.08);
+}
+
+.main {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+.footer {
+  padding: 20px 24px 32px;
+  color: var(--muted);
+  font-size: 14px;
+  text-align: center;
+}
+
+@media (max-width: 600px) {
+  .headerInner,
+  .main {
+    padding: 16px;
+  }
+}

@@ -1,0 +1,69 @@
+.region {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  z-index: 60;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: min(360px, calc(100vw - 40px));
+}
+
+.toast {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 14px;
+  border-radius: 14px;
+  background: var(--ink);
+  color: #fff;
+  box-shadow: var(--shadow);
+  animation: slide 0.2s ease-out;
+}
+
+.icon {
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: rgb(255 255 255 / 0.15);
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.success .icon {
+  background: #22c55e;
+}
+
+.error .icon {
+  background: #ef4444;
+}
+
+.info .icon {
+  background: var(--brand);
+}
+
+.message {
+  flex: 1;
+  font-size: 14px;
+}
+
+.close {
+  border: none;
+  background: transparent;
+  color: rgb(255 255 255 / 0.7);
+  cursor: pointer;
+}
+
+.close:hover {
+  color: #fff;
+}
+
+@keyframes slide {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+}
